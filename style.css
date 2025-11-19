@@ -94,6 +94,7 @@ img:hover {
     grid-column-start: 2;
   }
 }
+
 @media (min-width: 900px) {
   :root {
     --columns: 7;
@@ -105,6 +106,7 @@ img:hover {
     grid-column-start: 2;
   }
 }
+
 @media (min-width: 1200px) {
   :root {
     --columns: 9;
